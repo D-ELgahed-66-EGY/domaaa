@@ -1,0 +1,136 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Cairo',sans-serif;
+}
+
+body{
+background:#0b0b0b;
+color:white;
+}
+
+/* NAV */
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px;
+background:#111;
+position:sticky;
+top:0;
+}
+
+.logo{
+color:#a855f7;
+font-size:20px;
+font-weight:bold;
+}
+
+nav button{
+margin:3px;
+padding:8px;
+border:none;
+border-radius:8px;
+background:#a855f7;
+color:white;
+cursor:pointer;
+}
+
+/* HERO */
+
+.hero{
+text-align:center;
+padding:40px;
+background:#1a0033;
+}
+
+/* SLIDER */
+
+.slider{
+text-align:center;
+padding:15px;
+background:#111;
+margin:10px;
+border-radius:10px;
+}
+
+.slide{display:none;}
+.slide.active{display:block;}
+
+/* SEARCH */
+
+.search{
+text-align:center;
+margin:10px;
+}
+
+.search input{
+width:80%;
+padding:12px;
+border:none;
+border-radius:10px;
+}
+
+/* FILTERS */
+
+.filters{
+text-align:center;
+margin:10px;
+}
+
+.filters button{
+margin:3px;
+padding:8px;
+border:none;
+border-radius:8px;
+background:#222;
+color:white;
+cursor:pointer;
+}
+
+.filters button:hover{
+background:#a855f7;
+}
+
+/* BOOKS */
+
+.books{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:15px;
+padding:15px;
+}
+
+.card{
+width:220px;
+background:#151515;
+border-radius:10px;
+overflow:hidden;
+}
+
+.card img{
+width:100%;
+height:250px;
+object-fit:cover;
+}
+
+.card-content{
+padding:10px;
+}
+
+.stars span{
+font-size:18px;
+cursor:pointer;
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:15px;
+background:#111;
+margin-top:20px;
+}

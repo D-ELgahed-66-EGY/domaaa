@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ar">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Book</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="book-page">
+
+    <img id="img">
+
+    <h1 id="title"></h1>
+
+    <p id="desc"></p>
+
+    <a id="download" href="#" target="_blank">
+        <button>📥 تحميل الكتاب</button>
+    </a>
+
+</div>
+
+<script>
+const books = JSON.parse(localStorage.getItem("books"));
+
+const id = new URLSearchParams(window.location.search).get("id");
+
+const book = books.find(b => b.id === id);
+
+document.getElementById("img").src = book.image;
+document.getElementById("title").innerText = book.title;
+document.getElementById("desc").innerText = book.desc;
+
+document.getElementById("download").href = book.file || "#";
+</script>
+
+</body>
+</html>
+}
+
+/* FAVORITES */
+
+function fav(id){
+
+alert("تمت الإضافة للمفضلة ❤️");
+
+}
+
+/* DARK MODE */
+
+function toggleMode(){
+
+document.body.classList.toggle("light");
+
+}

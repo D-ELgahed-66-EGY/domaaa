@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ar">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Admin Panel 🔥</title>
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+body{background:#0b0b0b;color:white;font-family:Cairo;text-align:center;padding:20px}
+input,select{
+padding:10px;
+margin:5px;
+width:250px;
+border-radius:8px;
+border:none;
+}
+button{
+padding:10px 15px;
+margin:5px;
+border:none;
+border-radius:8px;
+background:#a855f7;
+color:white;
+cursor:pointer;
+}
+.box{background:#151515;padding:15px;margin:10px;border-radius:10px}
+</style>
+
+</head>
+
+<body>
+
+<h1>📚 لوحة التحكم - Doma Library</h1>
+
+<div class="box">
+
+<h3>➕ إضافة كتاب</h3>
+
+<input id="title" placeholder="اسم الكتاب">
+<input id="desc" placeholder="الوصف">
+<input id="image" placeholder="رابط الصورة">
+<input id="file" placeholder="رابط PDF">
+
+<select id="category">
+<option>روايات</option>
+<option>رعب</option>
+<option>رومانسي</option>
+<option>كتب</option>
+</select>
+
+<br>
+
+<button onclick="addBook()">إضافة</button>
+
+</div>
+
+<div class="box">
+
+<h3>🗑 حذف كتاب</h3>
+
+<input id="deleteId" placeholder="ID الكتاب">
+<button onclick="deleteBook()">حذف</button>
+
+</div>
+
+<div class="box">
+
+<h3>📊 إحصائيات</h3>
+<p id="stats"></p>
+
+</div>
+
+<script src="admin.js"></script>
+
+</body>
+</html>

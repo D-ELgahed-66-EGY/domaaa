@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ar">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Reader 📖</title>
+
+<style>
+
+body{
+margin:0;
+background:#111;
+display:flex;
+flex-direction:column;
+height:100vh;
+}
+
+nav{
+padding:10px;
+background:#000;
+color:white;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+button{
+padding:8px 12px;
+border:none;
+background:#a855f7;
+color:white;
+border-radius:8px;
+cursor:pointer;
+}
+
+iframe{
+flex:1;
+width:100%;
+border:none;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+<span>📖 قراءة الكتاب</span>
+<button onclick="goBack()">⬅ رجوع</button>
+</nav>
+
+<iframe id="pdf"></iframe>
+
+<script>
+
+let file = localStorage.getItem("currentBook");
+
+document.getElementById("pdf").src = file;
+
+function goBack(){
+window.history.back();
+}
+
+</script>
+
+</body>
+</html>

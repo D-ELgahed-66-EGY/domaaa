@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ar">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Dashboard 📊</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700;900&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+margin:0;
+font-family:'Cairo';
+background:#0b0b0b;
+color:white;
+}
+
+header{
+padding:20px;
+text-align:center;
+background:#111;
+font-size:22px;
+font-weight:bold;
+}
+
+.container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:15px;
+padding:20px;
+}
+
+.card{
+background:#151515;
+padding:20px;
+border-radius:12px;
+text-align:center;
+box-shadow:0 0 10px rgba(168,85,247,0.3);
+}
+
+.card h2{
+color:#a855f7;
+margin:10px 0;
+}
+
+button{
+margin:20px auto;
+display:block;
+padding:10px 15px;
+border:none;
+border-radius:8px;
+background:#a855f7;
+color:white;
+cursor:pointer;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>📊 Doma Library Dashboard</header>
+
+<div class="container">
+
+<div class="card">
+<h3>📚 إجمالي الكتب</h3>
+<h2 id="totalBooks">0</h2>
+</div>
+
+<div class="card">
+<h3>❤️ المفضلة</h3>
+<h2 id="favorites">0</h2>
+</div>
+
+<div class="card">
+<h3>⭐ تقييمات مسجلة</h3>
+<h2 id="ratings">0</h2>
+</div>
+
+<div class="card">
+<h3>🆕 كتب الأدمن</h3>
+<h2 id="custom">0</h2>
+</div>
+
+</div>
+
+<button onclick="goBack()">⬅ رجوع للموقع</button>
+
+<script src="dashboard.js"></script>
+
+</body>
+</html>

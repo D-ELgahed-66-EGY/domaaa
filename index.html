@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ar">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Doma Library 📚</title>
+
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700;900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<nav>
+<div class="logo">📚 Doma Library</div>
+
+<div>
+<button onclick="register()">👤</button>
+<button onclick="logout()">🚪</button>
+<button onclick="getTopRated()">📊</button>
+<button onclick="getRecommended()">🧠</button>
+<button onclick="toggleMode()">🌙</button>
+</div>
+
+</nav>
+
+<section class="hero">
+<h1>اكتشف عالم الكتب 😼</h1>
+<p>مكتبة ضخمة + تقييم + اقتراحات</p>
+</section>
+
+<div class="slider">
+<div class="slide active">📚 أهلاً بيك في Doma Library</div>
+<div class="slide">🔥 2000 كتاب جاهزين</div>
+<div class="slide">⭐ تقييم + اقتراحات</div>
+</div>
+
+<section class="search">
+<input type="text" placeholder="ابحث عن كتاب...">
+</section>
+
+<div class="filters">
+<button onclick="filter('all')">الكل</button>
+<button onclick="filter('روايات')">روايات</button>
+<button onclick="filter('رعب')">رعب</button>
+<button onclick="filter('رومانسي')">رومانسي</button>
+<button onclick="filter('كتب')">كتب</button>
+</div>
+
+<section class="books"></section>
+
+<footer>
+<p>Made By Doma  • 2026</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
